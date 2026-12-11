@@ -12,7 +12,7 @@ AppId={{2C7F1E64-9B48-4D7A-A5E3-6F0B27C914DA}
 AppName={#NombreApp}
 AppVersion={#Version}
 AppPublisher=APOGEA Consulting
-AppPublisherURL=https://github.com/JardiMargalefAgusti/multiCAD-mcp
+AppPublisherURL=https://github.com/APOGEA/mcp-multicad
 DefaultDirName={autopf}\multiCAD-MCP
 DefaultGroupName={#NombreApp}
 ; per-user y sin UAC: el registro del MCP corre como el usuario final,
